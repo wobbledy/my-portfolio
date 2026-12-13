@@ -1,6 +1,6 @@
 # Portfolio
 
-Zach Leone's portfolio, live at **https://wobbledy.com/portfolio/**.
+Zach Leone's portfolio, live at **https://wobbledy.com/my-portfolio/**.
 
 React + Vite, deployed to GitHub Pages by [.github/workflows/deploy.yml](.github/workflows/deploy.yml) on every push to `main`.
 
@@ -8,9 +8,9 @@ React + Vite, deployed to GitHub Pages by [.github/workflows/deploy.yml](.github
 
 ```bash
 npm install
-npm run dev       # http://localhost:5173/portfolio/
+npm run dev       # http://localhost:5173/my-portfolio/
 npm run build     # production build in dist/
-npm run preview   # serve dist/ at http://localhost:4173/portfolio/
+npm run preview   # serve dist/ at http://localhost:4173/my-portfolio/
 ```
 
 ## Editing content
@@ -34,5 +34,5 @@ npm run preview   # serve dist/ at http://localhost:4173/portfolio/
 ## Domain
 
 `wobbledy.com` is the custom domain of the `wobbledy.github.io` repo. GitHub Pages serves every other repo's
-site under it, so this repo (named `portfolio`) appears at `/portfolio/`. That's why `base` in
-[vite.config.js](vite.config.js) is `/portfolio/`.
+site under it, so this repo (named `my-portfolio`) appears at `/my-portfolio/`. That's why `base` in
+[vite.config.js](vite.config.js) is `/my-portfolio/`. The older `portfolio` repo still serves its own site at `/portfolio/`.
