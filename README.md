@@ -1,6 +1,6 @@
 # Portfolio
 
-Zach Leone's portfolio, live at **https://wobbledy.com/portfolio/**.
+Zach Leone's portfolio, live at **https://leone.dev/portfolio/**.
 
 React + Vite, deployed to GitHub Pages by [.github/workflows/deploy.yml](.github/workflows/deploy.yml) on every push to `main`.
 
@@ -26,13 +26,13 @@ npm run preview   # serve dist/ at http://localhost:4173/portfolio/
 ## Where the project demos live
 
 - **GitHub Pages projects** link to `/weather-dashboard/` and so on. They're on the same domain as this site.
-- **Server projects** run on the project VM at `https://<repo>.wobbledy.com`. While the VM isn't running, they
+- **Server projects** run on the project VM at `https://<repo>.leone.dev`. While the VM isn't running, they
   have `comingSoon: true`, so the card says "Live demo coming soon" instead of linking to a dead page. Delete
   that line when the demo is up.
 - **APIs and command-line apps** have no `liveUrl`, so the card only links to the code.
 
 ## Domain
 
-`wobbledy.com` is the custom domain of the `wobbledy.github.io` repo. GitHub Pages serves every other repo's
+`leone.dev` is the custom domain of the `wobbledy.github.io` repo. GitHub Pages serves every other repo's
 site under it, so this repo (named `portfolio`) appears at `/portfolio/`. That's why `base` in
 [vite.config.js](vite.config.js) is `/portfolio/`.
