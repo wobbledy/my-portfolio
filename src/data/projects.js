@@ -10,6 +10,7 @@ import motivateMe from '../imgs/motivate-me.webp';
 import scheduler from '../imgs/work-day-scheduler.webp';
 
 // Each project has:
+//   category   - 'Full stack', 'Front end' or 'Back end' (used by the filter buttons)
 //   liveUrl    - where the running app is (leave it out if there's nothing to click)
 //   liveLabel  - text for the live link when it isn't a running app (default "Live demo")
 //   codeUrl    - the GitHub repo
@@ -22,6 +23,7 @@ import scheduler from '../imgs/work-day-scheduler.webp';
 const projects = [
   {
     title: 'Ink Watch',
+    category: 'Full stack',
     description:
       'A social site for tattoo lovers: share your ink, browse other people’s work, and find artists near you on a map.',
     tech: ['React', 'GraphQL', 'Apollo', 'MongoDB', 'Google Maps'],
@@ -32,6 +34,7 @@ const projects = [
   },
   {
     title: 'Budget Builder',
+    category: 'Full stack',
     description:
       'Log expenses through the month and see where the money went, broken down by category with charts, to plan next month’s budget.',
     tech: ['Express', 'Handlebars', 'MySQL', 'Sequelize', 'Chart.js'],
@@ -42,6 +45,7 @@ const projects = [
   },
   {
     title: 'Just Another Text Editor',
+    category: 'Full stack',
     description:
       'A text editor that installs as a progressive web app, works offline, and saves what you type to IndexedDB.',
     tech: ['Webpack', 'Workbox', 'IndexedDB', 'PWA', 'Express'],
@@ -51,6 +55,7 @@ const projects = [
   },
   {
     title: 'Note Taker',
+    category: 'Full stack',
     description: 'Write, save, and delete notes, backed by a small Express API that stores them on the server.',
     tech: ['Node.js', 'Express', 'REST API'],
     image: noteTaker,
@@ -59,6 +64,7 @@ const projects = [
   },
   {
     title: 'Weather Dashboard',
+    category: 'Front end',
     description: 'Current conditions and a five-day forecast for any city, with a search history you can click back through.',
     tech: ['JavaScript', 'OpenWeather API', 'Bootstrap'],
     image: weather,
@@ -67,6 +73,7 @@ const projects = [
   },
   {
     title: 'Motivate Me',
+    category: 'Front end',
     description: 'One click for a random inspirational quote and a song to go with it, to get the day started.',
     tech: ['JavaScript', 'Quotable API', 'iTunes Search API'],
     image: motivateMe,
@@ -76,6 +83,7 @@ const projects = [
   },
   {
     title: 'Work Day Scheduler',
+    category: 'Front end',
     description: 'An hour-by-hour planner that colors past, present, and future hours and remembers your plans in the browser.',
     tech: ['jQuery', 'Day.js', 'Bootstrap', 'localStorage'],
     image: scheduler,
@@ -84,6 +92,7 @@ const projects = [
   },
   {
     title: 'Social Network API',
+    category: 'Back end',
     description: 'A REST API for a social network: users, thoughts, reactions, and friend lists.',
     tech: ['Node.js', 'Express', 'MongoDB', 'Mongoose'],
     image: socialNetwork,
@@ -92,6 +101,7 @@ const projects = [
   },
   {
     title: 'E-Commerce Backend',
+    category: 'Back end',
     description: 'The back end for a shop: products, categories, and tags with full create, read, update, and delete routes.',
     tech: ['Node.js', 'Express', 'Sequelize', 'MySQL'],
     image: ecommerce,
@@ -100,6 +110,7 @@ const projects = [
   },
   {
     title: 'Employee Tracker',
+    category: 'Back end',
     description: 'A command-line app for managing a company’s departments, roles, and employees in MySQL.',
     tech: ['Node.js', 'Inquirer', 'MySQL'],
     image: employeeTracker,
