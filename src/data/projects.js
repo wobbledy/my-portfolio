@@ -11,6 +11,7 @@ import scheduler from '../imgs/work-day-scheduler.webp';
 
 // Each project has:
 //   liveUrl    - where the running app is (leave it out if there's nothing to click)
+//   liveLabel  - text for the live link when it isn't a running app (default "Live demo")
 //   codeUrl    - the GitHub repo
 //   comingSoon - true while the project VM isn't running yet. The card says
 //                "Live demo coming soon" instead of linking to liveUrl.
@@ -28,7 +29,6 @@ const projects = [
     team: true,
     liveUrl: 'https://ink-watch.leone.dev',
     codeUrl: 'https://github.com/wobbledy/ink-watch-demo',
-    comingSoon: true,
   },
   {
     title: 'Budget Builder',
@@ -38,8 +38,7 @@ const projects = [
     image: budgetBuilder,
     team: true,
     liveUrl: 'https://budget-builder.leone.dev',
-    codeUrl: 'https://github.com/SaintOfMirren/Budget-Builder',
-    comingSoon: true,
+    codeUrl: 'https://github.com/wobbledy/Budget-Builder',
   },
   {
     title: 'Just Another Text Editor',
@@ -49,7 +48,6 @@ const projects = [
     image: textEditor,
     liveUrl: 'https://text-editor.leone.dev',
     codeUrl: 'https://github.com/wobbledy/text-editor',
-    comingSoon: true,
   },
   {
     title: 'Note Taker',
@@ -58,7 +56,6 @@ const projects = [
     image: noteTaker,
     liveUrl: 'https://note-taker.leone.dev',
     codeUrl: 'https://github.com/wobbledy/note-taker',
-    comingSoon: true,
   },
   {
     title: 'Weather Dashboard',
@@ -90,6 +87,7 @@ const projects = [
     description: 'A REST API for a social network: users, thoughts, reactions, and friend lists.',
     tech: ['Node.js', 'Express', 'MongoDB', 'Mongoose'],
     image: socialNetwork,
+    liveUrl: 'https://social-network-api.leone.dev',
     codeUrl: 'https://github.com/wobbledy/social-network-api',
   },
   {
@@ -97,6 +95,7 @@ const projects = [
     description: 'The back end for a shop: products, categories, and tags with full create, read, update, and delete routes.',
     tech: ['Node.js', 'Express', 'Sequelize', 'MySQL'],
     image: ecommerce,
+    liveUrl: 'https://e-commerce-backend.leone.dev',
     codeUrl: 'https://github.com/wobbledy/e-commerce-backend',
   },
   {
@@ -104,6 +103,8 @@ const projects = [
     description: 'A command-line app for managing a company’s departments, roles, and employees in MySQL.',
     tech: ['Node.js', 'Inquirer', 'MySQL'],
     image: employeeTracker,
+    liveUrl: '/employee-tracker/',
+    liveLabel: 'Watch demo',
     codeUrl: 'https://github.com/wobbledy/employee-tracker',
   },
 ];

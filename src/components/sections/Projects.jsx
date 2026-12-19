@@ -32,7 +32,7 @@ export default function Projects() {
 
                   {!project.comingSoon && project.liveUrl && (
                     <a className="card__link" href={project.liveUrl}>
-                      <FaArrowUpRightFromSquare /> Live demo
+                      <FaArrowUpRightFromSquare /> {project.liveLabel || 'Live demo'}
                     </a>
                   )}
 
