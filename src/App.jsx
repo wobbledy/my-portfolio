@@ -6,9 +6,11 @@ import Projects from './components/sections/Projects';
 import Resume from './components/sections/Resume';
 import Contact from './components/sections/Contact';
 import useReveal from './hooks/useReveal';
+import useInPageLinks from './hooks/useInPageLinks';
 
 export default function App() {
   useReveal();
+  useInPageLinks();
 
   return (
     <>
