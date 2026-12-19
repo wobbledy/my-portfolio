@@ -17,6 +17,14 @@
     <meta property="og:image:alt" content="Zach Leone, systems administrator and full-stack developer" />
     <meta name="twitter:card" content="summary_large_image" />
     <title>Zach Leone · Portfolio</title>
+    <script>
+      // Pick light or dark before the page draws, so it doesn't flash (see src/hooks/useTheme.js)
+      try {
+        var saved = localStorage.getItem('theme');
+        var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch (e) {}
+    </script>
   </head>
   <body>
     <div id="root"></div>
