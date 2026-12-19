@@ -1,5 +1,5 @@
 export const links = {
-  email: 'zjleone@gmail.com',
+  email: 'zach@leone.dev',
   github: 'https://github.com/wobbledy',
   linkedin: 'https://www.linkedin.com/in/zachary-leone',
 };
